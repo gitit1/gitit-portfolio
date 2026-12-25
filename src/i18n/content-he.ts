@@ -9,9 +9,9 @@
 // source of truth and this file supplies the Hebrew *rendering* only.
 //
 // Every string below is owner-approved verbatim (approval sheet, 2026-09-07,
-// artifact 403d7005), EXCEPT the strings changed on 2026-12-25 in the branding
-// draft (maccabi, independent, agents, evals, node, solo, the AI tagline):
-// those still need her approval before a deploy. Do not reword them here — re-ask her. Owner rulings that
+// artifact 403d7005; the strings changed on 2026-12-25 — maccabi, independent,
+// agents, evals, node, solo, the AI tagline — approved by her the same day).
+// Do not reword them here — re-ask her. Owner rulings that
 // shape the wording:
 //   · company and product names stay English (Maccabi, Browzwear, React, MCP)
 //   · (2026-09-07: "AI Product Builder" stayed English; the title was replaced in the 2026-12-25 draft)

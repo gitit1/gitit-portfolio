@@ -758,12 +758,12 @@ export const projectPagesContent: ProjectPageContent[] = [
           { id: 'co-authored', value: '608', label: 'commits co-authored with Claude', measures: 'Commits whose message carries a Co-Authored-By: Claude trailer' },
         ],
       },
-      // The games themselves are public (no sign-in); there is no separate
-      // landing site yet (2026-11-04: assaf.gititregev.com opens on the games).
+      // The landing went live 2026-12-25 at /about/en/ (Hebrew: /about/). The
+      // site root still opens straight on the games, for the kids.
       productSite: {
         note: 'The games are live and open to everyone.',
-        url: 'https://assaf.gititregev.com',
-        label: 'Play the games',
+        url: 'https://assaf.gititregev.com/about/en/',
+        label: "See the games' own site",
       },
     },
     // assaf-friends-games-3d: README.md; ProjectSettings/ProjectVersion.txt
@@ -1079,10 +1079,12 @@ export const projectPagesContent: ProjectPageContent[] = [
           { id: 'mcp', value: '10', label: 'MCP tools', measures: '7 only read; 3 write, within narrow limits' },
         ],
       },
-      // The site opens on a sign-in screen and has no demo account
-      // (measured 2026-11-04), so there is no link out.
+      // Public landing since 2026-12-25; the library behind it still needs an
+      // account, and there is no demo account.
       productSite: {
-        note: 'No public link: the site opens on a sign-in screen and has no demo account.',
+        note: 'Has its own product site. The library itself needs an account.',
+        url: 'https://str.gititregev.com',
+        label: "See the project's own site",
       },
     },
     meta: {

@@ -41,7 +41,7 @@ type ProjectCaseStudyHe = {
   aiWork: { decides: string[]; delegates: string[]; verifies: string[] };
   courseChanges?: Record<string, { title: string; text: string }>;
   metrics?: { asOf: string; items: Record<string, { label: string; measures: string }> };
-  productSite?: { note: string; label?: string };
+  productSite?: { note: string; url?: string; label?: string };
 };
 
 type ProjectPageHe = {
@@ -338,7 +338,11 @@ const pagesHe: Record<ProjectPageId, ProjectPageHe> = {
           'co-authored': { label: 'קומיטים שנכתבו יחד עם Claude', measures: 'קומיטים שבהודעה שלהם יש שורת ⁦Co-Authored-By: Claude⁩' },
         },
       },
-      productSite: { note: 'המשחקים חיים ופתוחים לכולם.', label: 'לשחק במשחקים' },
+      productSite: {
+        note: 'המשחקים חיים ופתוחים לכולם.',
+        url: 'https://assaf.gititregev.com/about/',
+        label: 'לאתר של המשחקים',
+      },
     },
     side: {
       title: 'משחק המיון, בנוי מחדש בתלת-ממד',
@@ -490,7 +494,7 @@ const pagesHe: Record<ProjectPageId, ProjectPageHe> = {
           mcp: { label: 'כלי MCP', measures: '7 רק קוראים; 3 כותבים, בגבולות צרים' },
         },
       },
-      productSite: { note: 'אין קישור פתוח: האתר נפתח על מסך כניסה, ואין חשבון הדגמה.' },
+      productSite: { note: 'יש לו אתר משלו. לספרייה עצמה צריך חשבון.', label: 'לאתר של הפרויקט' },
     },
     heroCaption: 'הפורטל: קשת בענן, המוטו של האתר ושלושת השערים.',
     galleryCaptions: [],
@@ -660,6 +664,7 @@ function localizeCaseStudy(cs: ProjectCaseStudy, he: ProjectCaseStudyHe | undefi
     productSite: cs.productSite && {
       ...cs.productSite,
       note: he.productSite?.note ?? cs.productSite.note,
+      url: he.productSite?.url ?? cs.productSite.url,
       label: he.productSite?.label ?? cs.productSite.label,
     },
   };
