@@ -2,7 +2,7 @@
 
 מצב: פתוח · תיעוד עדכני של האתר החי בפרויקט פעיל ופתוח לציבור, בלי סימן להתיישנות.
 
-Personal site of **Gitit Regev — AI Product Builder**. Live at
+Personal site of **Gitit Regev, Senior Software Engineer**. Live at
 **[gititregev.com](https://gititregev.com)**.
 
 It is a portfolio that is itself an AI product: the resume is a single source of

@@ -22,7 +22,7 @@ import { ElectronsField } from './components/common/ElectronsField';
 // The home <title> — keep in sync with index.html. A constant, not read from
 // the document: a visit that STARTS on a project page loads
 // build/<slug>/index.html, whose <title> is the project's own.
-const HOME_TITLE = 'Gitit Regev — AI Product Builder';
+const HOME_TITLE = 'Gitit Regev | Senior Software Engineer, AI-First Development';
 
 export default function App() {
   const { theme, toggle } = useTheme();

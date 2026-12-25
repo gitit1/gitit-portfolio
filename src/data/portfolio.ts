@@ -34,7 +34,7 @@ import wildhearthArt from '../styles/assets/portfolio/wildhearth/title-vista.png
 // real screenshot of the live public site, taken 2026-11-04.
 import mflArt from '../styles/assets/portfolio/mfl/str-hero.jpg';
 import assafFriendsGamesArt from '../styles/assets/portfolio/friends-world/d-home.jpg';
-import homebaseArt from '../styles/assets/portfolio/homebase/icon.png';
+import homebaseArt from '../styles/assets/portfolio/homebase/apps.png';
 import { portfolioContent, type ProjectState, type PortfolioProjectContent } from './portfolio-content';
 import { findProjectPage } from './project-pages-content';
 
@@ -71,8 +71,7 @@ const art: Partial<Record<string, PortfolioArt>> = {
   },
   homebase: {
     src: homebaseArt,
-    alt: 'Homebase Hub app icon: two interlocking rings.',
-    fit: 'contain',
+    alt: 'Homebase: tiles for its six apps, budget, tasks, media, investments, recipes and files.',
   },
 };
 

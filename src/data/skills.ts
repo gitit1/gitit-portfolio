@@ -39,7 +39,7 @@ export type Capability = {
 export const groupMeta: Record<CapabilityGroup, { label: string; tagline: string }> = {
   ai: {
     label: 'AI',
-    tagline: 'Building with LLMs, end to end.',
+    tagline: 'Directing AI coding agents.',
   },
   engineering: {
     label: 'Engineering',
@@ -57,13 +57,13 @@ export const capabilities: Capability[] = [
     id: 'agents',
     group: 'ai',
     name: 'Agents & agentic workflows',
-    blurb: 'Design and ship multi-step LLM workflows and tool-using agents that do real work.',
+    blurb: 'Scoped briefs, several coding agents in parallel, and approval gates.',
   },
   {
     id: 'mcp',
     group: 'ai',
     name: 'MCP servers',
-    blurb: 'Build Model Context Protocol servers so agents can safely plug into data and tools — including this site.',
+    blurb: 'Build Model Context Protocol servers so agents can safely use data and tools, this site included.',
   },
   {
     id: 'prompt',
@@ -74,8 +74,8 @@ export const capabilities: Capability[] = [
   {
     id: 'evals',
     group: 'ai',
-    name: 'Evals & quality',
-    blurb: 'Measure LLM output with evals and guardrails instead of vibes, and iterate on what the numbers show.',
+    name: 'Verification & quality',
+    blurb: 'Nothing an agent builds ships on its word: tests, screenshots and measured results come first.',
   },
   {
     id: 'strategy',
@@ -93,8 +93,8 @@ export const capabilities: Capability[] = [
   {
     id: 'node',
     group: 'engineering',
-    name: 'Node & serverless',
-    blurb: 'APIs, streaming backends and serverless functions (this site runs its own).',
+    name: 'Node.js & APIs',
+    blurb: 'APIs, streaming backends and the databases behind them (this site runs its own server).',
   },
   {
     id: 'data',
@@ -105,8 +105,8 @@ export const capabilities: Capability[] = [
   {
     id: 'solo',
     group: 'engineering',
-    name: 'Ships solo',
-    blurb: 'Comfortable owning a product from empty repo to deployed, domain and all.',
+    name: 'Self-hosted infrastructure',
+    blurb: 'Docker, Coolify, private networking, single sign-on and tested backups.',
   },
   // Product
   {

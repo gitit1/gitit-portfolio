@@ -12,9 +12,9 @@ type AiChatProps = {
 };
 
 const STARTERS = [
-  'What does "AI Product Builder" mean?',
+  'How does she work with AI agents?',
   'What did she build at Browzwear?',
-  'Tell me about MFL',
+  'Tell me about Homebase',
   'What AI skills does she have?',
 ];
 

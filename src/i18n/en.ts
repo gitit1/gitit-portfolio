@@ -4,7 +4,7 @@ export const en: Dict = {
   hero: {
     eyebrow: 'Public profile · interactive résumé',
     name: 'Gitit Regev',
-    role: 'AI Product Builder · Senior Frontend Developer — 12+ years in the field',
+    role: 'Senior Software Engineer · Full-stack and AI-first development, 12+ years in tech',
     terminalPrompt: 'gitit@ai:~$',
     receipts: [
       'explain(): 19,092 → 24 docs',
@@ -14,8 +14,8 @@ export const en: Dict = {
     ],
     receiptsSrLabel: 'Recent build receipts:',
     chips: [
-      { value: '2013', label: 'In the field since — 12+ years' },
-      { value: '4', label: 'Public projects' },
+      { value: '2013', label: 'In tech since' },
+      { value: '4', label: 'Projects' },
       { value: '→', label: 'Every claim ends in a receipt' },
     ],
   },
@@ -43,7 +43,7 @@ export const en: Dict = {
   howIBuild: {
     eyebrow: 'How I build',
     title: 'AI fluency, backed by a decade of shipping.',
-    lead: 'Dev skills are the superpower behind the PM thinking — I decide what to build, then build it.',
+    lead: 'I decide what to build, direct the agents that build it, and check what comes back.',
     bridge: {
       claim: 'I see the whole picture and the smallest detail at the same time.',
       kicker:
@@ -75,7 +75,7 @@ export const en: Dict = {
 
   projects: {
     eyebrow: 'Projects',
-    title: 'The public projects.',
+    title: 'Projects, with their real status.',
     lead: 'Real work only — live, in development, or local. Each card says exactly where it stands.',
     graphLabel: 'What they share',
     graphHint: 'Hover a project or a capability to trace the connections.',
@@ -152,7 +152,7 @@ export const en: Dict = {
 
   experience: {
     eyebrow: 'Experience',
-    title: 'Twelve years building products people use.',
+    title: 'Twelve years in tech, most of them building web products.',
   },
 
   aiNative: {

@@ -10,15 +10,15 @@ export type Link = {
 
 export const profile = {
   name: 'Gitit Regev',
-  title: 'AI Product Builder',
-  tagline: 'From product strategy to shipped AI agents.',
+  title: 'Senior Software Engineer',
+  tagline: 'Full-stack and AI-first development, from plan to running system.',
   location: 'Israel',
   // Positioning paragraph — used in the hero intro, chat system prompt, and llms.txt summary.
   summary:
-    'I am a full-stack developer turned AI Product Builder. After 12+ years shipping React and Node products, I now design and build with LLMs end to end — agentic workflows, MCP servers, prompt systems and evals — and I still write the code myself. I think like a PM about what to build and why, and I execute like an engineer to make it real.',
+    'I am a senior software engineer with 12+ years in tech, working full-stack: React and TypeScript on the front, Node.js and databases behind it, Docker and self-hosted infrastructure underneath. My focus is AI-first development. I design systems, split the work into scoped tasks for AI coding agents, and review what comes back (tests, screenshots, measured results) before anything ships.',
   // A tighter one-liner for meta descriptions and cards.
   blurb:
-    'AI Product Builder — PM thinking, developer execution. I design and ship LLM products, agents and MCP servers.',
+    'Senior Software Engineer, full-stack and AI-first. I design systems, direct the AI agents that build them, and verify the result.',
   headshot: 'home/gitit.jpg',
   email: 'gititregev1@gmail.com',
   links: {

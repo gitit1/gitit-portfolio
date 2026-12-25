@@ -82,6 +82,18 @@ export function buildChatSystemPrompt(): string {
   ].join('\n');
 }
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** "Feb 2021 - Jan 2025" -> ISO start/end, as the JSON Resume schema requires. */
+function isoPeriod(period: string): { startDate: string; endDate?: string } {
+  const iso = (text: string) => {
+    const [month, year] = text.split(' ');
+    return `${year}-${String(MONTHS.indexOf(month) + 1).padStart(2, '0')}`;
+  };
+  const [start, end] = period.split(' - ');
+  return end === 'Present' ? { startDate: iso(start) } : { startDate: iso(start), endDate: iso(end) };
+}
+
 /** JSON Resume (https://jsonresume.org) representation. */
 export function toJsonResume() {
   return {
@@ -109,14 +121,14 @@ export function toJsonResume() {
       name: exp.company,
       position: exp.role,
       url: exp.link,
-      startDate: exp.period,
+      ...isoPeriod(exp.period),
       highlights: exp.bullets,
     })),
     projects: portfolio.map((p) => ({
       name: p.name,
       description: p.tagline,
       highlights: [p.stateLabel],
-      startDate: p.year,
+      startDate: p.year.slice(0, 4),
       ...(p.externalLink ? { url: p.externalLink } : {}),
     })),
     skills: groupOrder.map((group) => ({

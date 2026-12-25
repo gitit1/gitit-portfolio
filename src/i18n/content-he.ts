@@ -9,10 +9,12 @@
 // source of truth and this file supplies the Hebrew *rendering* only.
 //
 // Every string below is owner-approved verbatim (approval sheet, 2026-09-07,
-// artifact 403d7005). Do not reword them here — re-ask her. Owner rulings that
+// artifact 403d7005), EXCEPT the strings changed on 2026-12-25 in the branding
+// draft (maccabi, independent, agents, evals, node, solo, the AI tagline):
+// those still need her approval before a deploy. Do not reword them here — re-ask her. Owner rulings that
 // shape the wording:
 //   · company and product names stay English (Maccabi, Browzwear, React, MCP)
-//   · the title "AI Product Builder" stays English in both languages
+//   · (2026-09-07: "AI Product Builder" stayed English; the title was replaced in the 2026-12-25 draft)
 //   · CV dates ARE translated to Hebrew
 //   · she removed every em dash from the proposals — keep it that way
 
@@ -31,7 +33,7 @@ type ExperienceCopy = { role: string; period: string; bullets: string[]; company
 const groupMetaHe: Record<CapabilityGroup, GroupCopy> = {
   ai: {
     label: 'AI',
-    tagline: 'בנייה עם מודלי שפה, מקצה לקצה.',
+    tagline: 'ניהול סוכני פיתוח.',
   },
   engineering: {
     label: 'הנדסה',
@@ -47,7 +49,7 @@ const capabilityHe: Record<CapabilityId, CapabilityCopy> = {
   agents: {
     name: 'סוכנים ותהליכים אוטונומיים',
     blurb:
-      'תכנון והשקה של תהליכי מודל-שפה רב-שלביים וסוכנים שמשתמשים בכלים ועושים עבודה אמיתית.',
+      'תכנון העבודה, חלוקה למשימות מוגדרות והפעלה של כמה סוכני פיתוח במקביל, עם נקודות אישור.',
   },
   mcp: {
     name: 'שרתי MCP',
@@ -59,9 +61,9 @@ const capabilityHe: Record<CapabilityId, CapabilityCopy> = {
     blurb: 'פרומפטים מובנים, עיצוב דוגמאות והנדסת הקשר שמחזיקים מעמד בייצור.',
   },
   evals: {
-    name: 'מדידה ואיכות',
+    name: 'בדיקה ואיכות',
     blurb:
-      'מדידת הפלט של המודל במבחנים ובמעקות בטיחות במקום בתחושת בטן, ושיפור לפי מה שהמספרים מראים.',
+      'שום דבר שסוכן בנה לא עולה לאוויר על סמך המילה שלו: קודם בדיקות, צילומי מסך ותוצאות מדודות.',
   },
   strategy: {
     name: 'אסטרטגיית מוצר עם AI',
@@ -73,16 +75,16 @@ const capabilityHe: Record<CapabilityId, CapabilityCopy> = {
       'עשר שנים בפרונטאנד, React, MobX, TypeScript, SCSS, במוצרים אמיתיים שצוותים אמיתיים משתמשים בהם.',
   },
   node: {
-    name: 'Node ו-Serverless',
-    blurb: 'ממשקי API, שרתי סטרימינג ופונקציות serverless (האתר הזה מריץ כאלה בעצמו).',
+    name: 'Node.js וממשקי API',
+    blurb: 'ממשקי API, שרתי סטרימינג ומסדי הנתונים שמאחוריהם (לאתר הזה יש שרת משלו).',
   },
   data: {
     name: 'נתונים וגריפה',
     blurb: 'מידול וגריפה של מאגרי נתונים גדולים (MongoDB, MySQL) עבור מוצרים שהיו צריכים אותם.',
   },
   solo: {
-    name: 'מוציאה מוצר לאוויר לבד',
-    blurb: 'נוח לי להחזיק מוצר מהתיקייה הריקה ועד העלייה לאוויר, כולל הדומיין.',
+    name: 'תשתית באירוח עצמי',
+    blurb: 'Docker, Coolify, רשת פרטית, כניסה אחת לכל האפליקציות וגיבויים שנבדקו, מתיקייה ריקה ועד דומיין חי.',
   },
   'product-thinking': {
     name: 'חשיבת מוצר',
@@ -105,17 +107,19 @@ const experienceHe: Record<Experience['theme'], ExperienceCopy> = {
   maccabi: {
     role: 'מפתחת פרונטאנד בכירה',
     period: 'אוקטובר 2025 – היום',
-    bullets: ['פיתוח פרונטאנד בכיר במכבי, בהשמה דרך SQLink Group.'],
+    bullets: [
+      'מפתחת צד שרת וצד לקוח בעזרת כלי AI.',
+      'מתאימה את תהליכי העבודה של הצוות כך שיותר מהם ירוצו עם AI.',
+    ],
   },
   independent: {
-    company: 'עצמאית',
-    // Owner ruling 2026-09-07: this title stays English in both languages.
-    role: 'AI Product Builder',
-    period: '2024 – היום',
+    company: 'פרויקטים אישיים',
+    role: 'תכנון מערכות ופיתוח עם סוכני AI',
+    period: 'דצמבר 2025 – היום',
     bullets: [
-      'מתכננת ומוציאה לאוויר מוצרי מודלי-שפה מקצה לקצה - תהליכי סוכנים, שרתי MCP, מערכות פרומפטים ומבחני איכות.',
-      'בניתי מערכת של אפליקציות אישיות (כספים, מעקב חובות משפחתי, ספריית מדיה, מרכז משחקים) עם Claude Code, באחריות מלאה על המוצר ועל ההנדסה.',
-      'האתר הזה עצמו הוא AI-native: צ׳אט חי המעוגן בקורות החיים, קורות חיים כשרת MCP, קובץ llms.txt וקורות חיים קריאים למכונה.',
+      'מתכננת ומובילה את Homebase, פלטפורמה אישית של יותר מ-20 מאגרי קוד (React, TypeScript, Node.js, Docker), שסוכני AI בונים לפי התכניות, הביקורות והאישורים שלי.',
+      'הקמתי תהליך עבודה שמריץ עד עשרה סוכנים במקביל: משימות מוגדרות, בדיקה לפני מיזוג, מסירות כתובות ויומן החלטות.',
+      'הכול רץ על שרת ביתי: Docker, Coolify, Tailscale, כניסה אחת, שער MCP עם יומן פעולות, וגיבויים ליליים מוצפנים עם תרגילי שחזור.',
     ],
   },
   browzwear: {

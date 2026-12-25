@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "generate": "tsx scripts/generate-static.mts",
+    "generate:cv": "tsx scripts/generate-cv.mts",
     "prebuild": "tsx scripts/generate-static.mts",
     "build": "vite build",
     "postbuild": "tsx scripts/generate-project-meta.mts",
@@ -36,6 +37,7 @@
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
     "@vitejs/plugin-react": "^4.2.1",
+    "docx": "^9.5.1",
     "esbuild": "^0.21.5",
     "eslint": "^8.57.0",
     "eslint-plugin-jsx-a11y": "^6.8.0",
